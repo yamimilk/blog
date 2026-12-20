@@ -1,0 +1,27 @@
+{
+  "article": "posts/2026-12-19-小红书推文-cc7e1f/article_v2.md",
+  "lang": "zh",
+  "primary_keyword": "小红书推文",
+  "metrics": {
+    "length": 3339,
+    "length_unit": "chars",
+    "h1_count": 1,
+    "h2_count": 6,
+    "meta_title_len": 24,
+    "meta_description_len": 88,
+    "keyword_hits": 12,
+    "keyword_density_pct": 1.8,
+    "cliche_hits": 0,
+    "internal_link_count": 5,
+    "data_needed_count": 2
+  },
+  "blockers_count": 0,
+  "warnings_count": 0,
+  "blockers": [],
+  "warnings": [],
+  "info": [
+    "Internal link hooks/links found: 5.",
+    "`[DATA_NEEDED]` markers for operator verification: 2."
+  ],
+  "lint_passed": true
+}

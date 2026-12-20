@@ -1,0 +1,96 @@
+{
+  "topic": "防晒的小红书推文",
+  "slug": "防晒的小红书推文-a1e3e9",
+  "primary_keyword": "防晒小红书推文",
+  "secondary_keywords": [
+    "防晒小红书文案",
+    "防晒霜种草笔记",
+    "防晒推文标题模板",
+    "防晒测评小红书",
+    "防晒推文合规避坑",
+    "敏感肌防晒种草",
+    "户外防晒文案"
+  ],
+  "notes": "",
+  "lang": "zh",
+  "mode": "v1",
+  "stage": "pending_human_review",
+  "max_check_rounds": 3,
+  "check_rounds": [
+    {
+      "round": 1,
+      "stage_type": "self",
+      "article": "article_v1.md",
+      "score": 78.0,
+      "lint_blockers": 1,
+      "passed": false,
+      "summary": "v1存在H1->H3跳级blocker，且缺FAQ独立H2、出海合规差异、测试判定规则及评论区置顶承接示例，自评78分进入v2",
+      "timestamp": "2026-12-19T18:37:21"
+    },
+    {
+      "round": 2,
+      "stage_type": "self",
+      "article": "article_v2.md",
+      "score": 90.0,
+      "lint_blockers": 0,
+      "passed": true,
+      "summary": "v2修复H1->H3跳级并补齐FAQ独立H2、出海合规差异、2mg/cm2参照、测试判定规则、3层漏斗表、评论区置顶示例及6项上线清单，0 blocker/0 warning，自评90分通过Gate A",
+      "timestamp": "2026-12-19T18:38:12"
+    }
+  ],
+  "latest_article": "article_panel_r3.md",
+  "final_file": null,
+  "v2_winner": null,
+  "human_feedback": [],
+  "feishu": {
+    "enabled": false,
+    "message_id": null,
+    "doc_url": null
+  },
+  "created_at": "2026-12-19T18:34:54",
+  "updated_at": "2026-12-19T22:25:50",
+  "self_score": 90.0,
+  "panel_rounds": [
+    {
+      "round": 1,
+      "article": "article_v2.md",
+      "scores": {
+        "deepseek": 86.0,
+        "codex": 76.0
+      },
+      "avg_score": 81.0,
+      "lint_blockers": 0,
+      "passed": false,
+      "timestamp": "2026-12-19T21:44:16"
+    },
+    {
+      "round": 2,
+      "article": "article_panel_r2.md",
+      "scores": {
+        "deepseek": 87.0,
+        "codex": 80.0
+      },
+      "avg_score": 83.5,
+      "lint_blockers": 0,
+      "passed": false,
+      "timestamp": "2026-12-19T21:47:43"
+    },
+    {
+      "round": 3,
+      "article": "article_panel_r3.md",
+      "scores": {
+        "deepseek": 86.0,
+        "codex": 82.0
+      },
+      "avg_score": 84.0,
+      "lint_blockers": 0,
+      "passed": false,
+      "timestamp": "2026-12-19T22:25:50"
+    }
+  ],
+  "panel_avg_score": 84.0,
+  "panel_scores": {
+    "deepseek": 86.0,
+    "codex": 82.0
+  }
+}

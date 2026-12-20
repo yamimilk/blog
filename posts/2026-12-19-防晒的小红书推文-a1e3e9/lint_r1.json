@@ -1,0 +1,29 @@
+{
+  "article": "posts/2026-12-19-防晒的小红书推文-a1e3e9/article_v1.md",
+  "lang": "zh",
+  "primary_keyword": "防晒小红书推文",
+  "metrics": {
+    "length": 4971,
+    "length_unit": "chars",
+    "h1_count": 1,
+    "h2_count": 6,
+    "meta_title_len": 25,
+    "meta_description_len": 93,
+    "keyword_hits": 11,
+    "keyword_density_pct": 1.55,
+    "cliche_hits": 0,
+    "internal_link_count": 4,
+    "data_needed_count": 3
+  },
+  "blockers_count": 1,
+  "warnings_count": 0,
+  "blockers": [
+    "Heading level skipped: H1 -> H3 ('30 秒速览：按你当前卡点直跳')."
+  ],
+  "warnings": [],
+  "info": [
+    "Internal link hooks/links found: 4.",
+    "`[DATA_NEEDED]` markers for operator verification: 3."
+  ],
+  "lint_passed": false
+}

@@ -1,0 +1,107 @@
+{
+  "topic": "小红书的推文",
+  "slug": "小红书的推文-842e16",
+  "primary_keyword": "小红书的推文",
+  "secondary_keywords": [
+    "小红书推文",
+    "小红书笔记",
+    "小红书文案",
+    "小红书推文怎么写",
+    "小红书种草",
+    "小红书SEO"
+  ],
+  "notes": "",
+  "lang": "zh",
+  "mode": "v1",
+  "stage": "pending_human_review",
+  "max_check_rounds": 3,
+  "check_rounds": [
+    {
+      "round": 1,
+      "stage_type": "self",
+      "article": "article_v1.md",
+      "score": 79.0,
+      "lint_blockers": 0,
+      "passed": false,
+      "summary": "Lint 0 blocker/0 warning; 自评 79/100（meta_title 与 4 类模板兑现度、数据诊断实操路径、结尾模板腔与分角色 CTA 待优化）",
+      "timestamp": "2026-12-19T21:43:50"
+    },
+    {
+      "round": 2,
+      "stage_type": "self",
+      "article": "article_v2.md",
+      "score": 87.0,
+      "lint_blockers": 0,
+      "passed": true,
+      "summary": "Lint 0 blocker/0 warning; 自评 87/100，补齐4类模板、真实材质边界、T+24h/T+7d复盘口径与分角色CTA，通过阶段A",
+      "timestamp": "2026-12-19T21:44:31"
+    }
+  ],
+  "latest_article": "article_panel_r3.md",
+  "final_file": null,
+  "v2_winner": null,
+  "human_feedback": [],
+  "feishu": {
+    "enabled": false,
+    "message_id": null,
+    "doc_url": null
+  },
+  "created_at": "2026-12-19T21:41:35",
+  "updated_at": "2026-12-19T22:31:16",
+  "self_score": 87.0,
+  "panel_rounds": [
+    {
+      "round": 1,
+      "article": "article_v2.md",
+      "scores": {
+        "deepseek": 86.0,
+        "codex": 73.0
+      },
+      "avg_score": 79.5,
+      "lint_blockers": 0,
+      "passed": false,
+      "timestamp": "2026-12-19T21:48:42"
+    },
+    {
+      "round": 2,
+      "article": "article_panel_r2_rev.md",
+      "scores": {
+        "deepseek": 86.0,
+        "codex": 81.0
+      },
+      "avg_score": 83.5,
+      "lint_blockers": 0,
+      "passed": false,
+      "timestamp": "2026-12-19T22:27:11"
+    },
+    {
+      "round": 3,
+      "article": "article_panel_r3.md",
+      "scores": {
+        "deepseek": 88.0,
+        "codex": 83.0
+      },
+      "avg_score": 85.5,
+      "lint_blockers": 0,
+      "passed": true,
+      "timestamp": "2026-12-19T22:30:41"
+    },
+    {
+      "round": 3,
+      "article": "article_panel_r3.md",
+      "scores": {
+        "deepseek": 87.0,
+        "codex": 83.0
+      },
+      "avg_score": 85.0,
+      "lint_blockers": 0,
+      "passed": true,
+      "timestamp": "2026-12-19T22:30:59"
+    }
+  ],
+  "panel_avg_score": 85.0,
+  "panel_scores": {
+    "deepseek": 87.0,
+    "codex": 83.0
+  }
+}

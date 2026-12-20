@@ -1,0 +1,83 @@
+{
+  "topic": "小红书推文",
+  "slug": "小红书推文-cc7e1f",
+  "primary_keyword": "小红书推文",
+  "secondary_keywords": [
+    "小红书推文怎么写",
+    "小红书爆款推文模板",
+    "小红书标题公式",
+    "小红书图文笔记运营",
+    "小红书违禁词规避",
+    "小红书搜索SEO"
+  ],
+  "notes": "",
+  "lang": "zh",
+  "mode": "v1",
+  "stage": "panel_reviewing",
+  "max_check_rounds": 3,
+  "check_rounds": [
+    {
+      "round": 1,
+      "stage_type": "self",
+      "article": "article_v1.md",
+      "score": 79.0,
+      "lint_blockers": 0,
+      "passed": false,
+      "summary": "v1 lint全通过但缺速览块、关键词落位表、可填空正文模板及7天承接计划，自评79分进入v2迭代",
+      "timestamp": "2026-12-19T17:32:42"
+    },
+    {
+      "round": 2,
+      "stage_type": "self",
+      "article": "article_v2.md",
+      "score": 89.0,
+      "lint_blockers": 0,
+      "passed": true,
+      "summary": "v2补齐30秒速览、关键词落位表、可填空正文模板、商业合规边界及7天测试表，0 blocker/0 warning，自评89分通过Gate A",
+      "timestamp": "2026-12-19T17:33:21"
+    }
+  ],
+  "latest_article": "article_panel_r2.md",
+  "final_file": null,
+  "v2_winner": null,
+  "human_feedback": [],
+  "feishu": {
+    "enabled": false,
+    "message_id": null,
+    "doc_url": null
+  },
+  "created_at": "2026-12-19T17:30:53",
+  "updated_at": "2026-12-19T18:08:38",
+  "self_score": 89.0,
+  "panel_rounds": [
+    {
+      "round": 1,
+      "article": "article_v2.md",
+      "scores": {
+        "deepseek": 86.0,
+        "codex": 77.0
+      },
+      "avg_score": 81.5,
+      "lint_blockers": 0,
+      "passed": false,
+      "timestamp": "2026-12-19T17:47:12"
+    },
+    {
+      "round": 2,
+      "article": "article_panel_r2.md",
+      "scores": {
+        "deepseek": 87.0,
+        "codex": 82.0
+      },
+      "avg_score": 84.5,
+      "lint_blockers": 0,
+      "passed": false,
+      "timestamp": "2026-12-19T18:08:38"
+    }
+  ],
+  "panel_avg_score": 84.5,
+  "panel_scores": {
+    "deepseek": 87.0,
+    "codex": 82.0
+  }
+}

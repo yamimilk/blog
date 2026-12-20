@@ -1,0 +1,49 @@
+{
+  "topic": "围巾博客营销",
+  "slug": "围巾博客营销-7d4d13",
+  "primary_keyword": "围巾博客营销",
+  "secondary_keywords": [
+    "围巾独立站SEO",
+    "围巾内容营销",
+    "围巾搭配指南",
+    "围巾材质对比",
+    "围巾博客选题",
+    "秋冬围巾营销"
+  ],
+  "notes": "",
+  "lang": "zh",
+  "mode": "v1",
+  "stage": "pending_human_review",
+  "max_check_rounds": 3,
+  "check_rounds": [
+    {
+      "round": 1,
+      "article": "article_v1.md",
+      "score": 77.0,
+      "lint_blockers": 0,
+      "passed": false,
+      "summary": "Lint 0 blockers/0 warnings, but rubric 77/100 (CTA 17<18): missing before/after copy example, concrete title templates, metric table dedup, and sharper closing CTA.",
+      "timestamp": "2026-12-19T16:50:56"
+    },
+    {
+      "round": 2,
+      "article": "article_v2.md",
+      "score": 89.0,
+      "lint_blockers": 0,
+      "passed": true,
+      "summary": "PASS: Lint 0 blockers/0 warnings; rubric 89/100 (23/23/22/21) after adding quick takeaway, 4 title templates, hemisphere note, before/after copy table, metric table, and sharper CTA.",
+      "timestamp": "2026-12-19T16:51:44"
+    }
+  ],
+  "latest_article": "article_v2.md",
+  "final_file": null,
+  "v2_winner": null,
+  "human_feedback": [],
+  "feishu": {
+    "enabled": false,
+    "message_id": null,
+    "doc_url": null
+  },
+  "created_at": "2026-12-19T16:49:20",
+  "updated_at": "2026-12-19T16:51:59"
+}

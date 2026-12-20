@@ -1,0 +1,27 @@
+{
+  "article": "posts/2026-12-19-圣诞节选题的博客-要展现我们的帐篷品质与高端定制优势-709886/article_v1.md",
+  "lang": "zh",
+  "primary_keyword": "高端定制圣诞帐篷",
+  "metrics": {
+    "length": 2728,
+    "length_unit": "chars",
+    "h1_count": 1,
+    "h2_count": 5,
+    "meta_title_len": 25,
+    "meta_description_len": 70,
+    "keyword_hits": 8,
+    "keyword_density_pct": 2.35,
+    "cliche_hits": 0,
+    "internal_link_count": 3,
+    "data_needed_count": 3
+  },
+  "blockers_count": 0,
+  "warnings_count": 0,
+  "blockers": [],
+  "warnings": [],
+  "info": [
+    "Internal link hooks/links found: 3.",
+    "`[DATA_NEEDED]` markers for operator verification: 3."
+  ],
+  "lint_passed": true
+}

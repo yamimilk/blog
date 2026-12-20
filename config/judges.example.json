@@ -1,0 +1,27 @@
+{
+  "_comment": "多模型交叉评审配置（Codex + DeepSeek）。复制为 config/judges.json 后填入 DeepSeek API Key。config/judges.json 已被 .gitignore 忽略。",
+  "self_pass_threshold": 80,
+  "panel_avg_threshold": 85,
+  "max_self_rounds": 3,
+  "max_panel_rounds": 3,
+  "judges": {
+    "codex": {
+      "enabled": true,
+      "type": "codex_cli",
+      "binary": "auto",
+      "model": "",
+      "timeout_sec": 240,
+      "role": "SEO 结构、搜索意图、信息增量与工程/事实严谨度评委"
+    },
+    "deepseek": {
+      "enabled": true,
+      "type": "openai_compatible",
+      "base_url": "https://api.deepseek.com/v1",
+      "model": "deepseek-chat",
+      "api_key": "",
+      "api_key_env": "DEEPSEEK_API_KEY",
+      "timeout_sec": 120,
+      "role": "可读性、去 AI 味、表达自然度与独立站商业转化评委"
+    }
+  }
+}

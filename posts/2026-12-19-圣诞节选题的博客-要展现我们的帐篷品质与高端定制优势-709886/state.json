@@ -1,0 +1,38 @@
+{
+  "topic": "圣诞节选题的博客，要展现我们的帐篷品质与高端定制优势",
+  "slug": "luxury-custom-christmas-tent-guide",
+  "primary_keyword": "高端定制圣诞帐篷",
+  "secondary_keywords": [
+    "圣诞活动篷房",
+    "冬季户外帐篷定制",
+    "高端商业快闪帐篷",
+    "透明玻璃幕墙帐篷"
+  ],
+  "notes": "",
+  "lang": "zh",
+  "mode": "v1",
+  "stage": "pending_human_review",
+  "max_check_rounds": 3,
+  "check_rounds": [
+    {
+      "round": 1,
+      "article": "article_v1.md",
+      "score": 91.0,
+      "lint_blockers": 0,
+      "passed": true,
+      "summary": "Lint 0 blockers/0 warnings; Rubric 91/100 PASS on Round 1",
+      "timestamp": "2026-12-19T16:30:02"
+    }
+  ],
+  "latest_article": "article_v1.md",
+  "final_file": null,
+  "v2_winner": null,
+  "human_feedback": [],
+  "feishu": {
+    "enabled": false,
+    "message_id": null,
+    "doc_url": null
+  },
+  "created_at": "2026-12-19T16:04:21",
+  "updated_at": "2026-12-19T16:30:02"
+}

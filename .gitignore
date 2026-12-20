@@ -1,0 +1,23 @@
+# Local secrets & environment
+config/.env
+.env
+config/feishu.json
+config/judges.json
+
+# Feishu bridge runtime artifacts
+.runtime/
+logs/
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+
+# OS & editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Temporary test outputs
+posts/_smoke_test*/

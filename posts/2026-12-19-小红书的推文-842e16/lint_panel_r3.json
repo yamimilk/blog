@@ -1,0 +1,26 @@
+{
+  "article": "posts/2026-12-19-小红书的推文-842e16/article_panel_r3.md",
+  "lang": "zh",
+  "primary_keyword": "小红书的推文",
+  "metrics": {
+    "length": 5038,
+    "length_unit": "chars",
+    "h1_count": 1,
+    "h2_count": 7,
+    "meta_title_len": 21,
+    "meta_description_len": 67,
+    "keyword_hits": 8,
+    "keyword_density_pct": 0.95,
+    "cliche_hits": 0,
+    "internal_link_count": 4,
+    "data_needed_count": 0
+  },
+  "blockers_count": 0,
+  "warnings_count": 0,
+  "blockers": [],
+  "warnings": [],
+  "info": [
+    "Internal link hooks/links found: 4."
+  ],
+  "lint_passed": true
+}

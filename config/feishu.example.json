@@ -1,0 +1,49 @@
+{
+  "_comment": "复制本文件为 config/feishu.json 后按实际情况修改。config/feishu.json 已被 .gitignore 忽略，不要提交。",
+  "lark_cli": "auto",
+  "allowed_senders": [
+    "ou_xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx"
+  ],
+  "allowed_chats": [
+    "oc_xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx"
+  ],
+  "allow_all": false,
+  "default_mode": "v1",
+  "default_lang": "auto",
+  "max_concurrency": 1,
+  "harness": {
+    "name": "gemini",
+    "type": "cli",
+    "command": "gemini -p \"\" --skip-trust --approval-mode yolo",
+    "shell": true,
+    "stdin_prompt": true,
+    "cwd": "D:/blog",
+    "env": {
+      "GEMINI_API_KEY": ""
+    },
+    "timeout_sec": 1800,
+    "startup_grace_sec": 120,
+    "poll_interval_sec": 3
+  },
+  "nlu": {
+    "enabled": false,
+    "command": "gemini -p \"\" --skip-trust --approval-mode plan",
+    "shell": true,
+    "timeout_sec": 20,
+    "env": {}
+  },
+  "_harness_examples": {
+    "antigravity_local_server_no_api_key": {
+      "name": "antigravity",
+      "type": "antigravity_ls",
+      "model": "pro",
+      "timeout_sec": 1800,
+      "poll_interval_sec": 3
+    }
+  },
+  "paths": {
+    "tasks_file": ".runtime/feishu_tasks.json",
+    "log_file": ".runtime/feishu_bridge.log",
+    "lock_file": ".runtime/feishu_bridge.lock"
+  }
+}

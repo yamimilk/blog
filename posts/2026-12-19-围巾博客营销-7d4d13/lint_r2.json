@@ -1,0 +1,27 @@
+{
+  "article": "posts/2026-12-19-围巾博客营销-7d4d13/article_v2.md",
+  "lang": "zh",
+  "primary_keyword": "围巾博客营销",
+  "metrics": {
+    "length": 4387,
+    "length_unit": "chars",
+    "h1_count": 1,
+    "h2_count": 7,
+    "meta_title_len": 22,
+    "meta_description_len": 73,
+    "keyword_hits": 7,
+    "keyword_density_pct": 0.96,
+    "cliche_hits": 0,
+    "internal_link_count": 5,
+    "data_needed_count": 5
+  },
+  "blockers_count": 0,
+  "warnings_count": 0,
+  "blockers": [],
+  "warnings": [],
+  "info": [
+    "Internal link hooks/links found: 5.",
+    "`[DATA_NEEDED]` markers for operator verification: 5."
+  ],
+  "lint_passed": true
+}
